@@ -18,7 +18,7 @@ Indie developer & technical writer building practical personal-productivity soft
 - **Deterministic AI Guardrails**: Three-layer separation (always-on rules constitution, lazy-loaded `SKILL.md` workflows, read-only subagent reconnaissance), FIFO resource locks, and read-before-retry timeout recovery.
 - **Security & Web Performance**: Supabase Row Level Security (RLS), pre-commit secret scanning, Core Web Vitals (LCP/INP/CLS), Canonical/OGP hygiene, and WCAG 2.2 / `overflowPx: 0` visual verification.
 - **QA, Testing & Observability**: ISTQB/DORA 4 metrics, deterministic schema contract tests, Playwright visual regression gates, and OpenTelemetry/Sentry real-event SLO verification.
-- **Data, Release & Community Ops**: Zero-downtime PostgreSQL/Supabase migrations, live deploy commit-SHA verification & safe rollbacks, and cross-channel profile/reply-SLA funnel hygiene.
+- **Prompt Evals, Data & Release/API Ops**: Golden Dataset regression evals, zero-downtime PostgreSQL/Supabase migrations, live deploy commit-SHA verification, webhook idempotency/backoff contracts, and cross-channel reply-SLA funnel hygiene.
 
 ## Public Channels & Writing
 
