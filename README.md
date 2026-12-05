@@ -10,7 +10,7 @@ Indie developer & technical writer building practical personal-productivity soft
 - **[my_web_app (自分株式会社)](https://my-web-app-b67f4.web.app)** — Cross-platform Flutter & Supabase workspace for tasks, personal finance, notes, and AI trials.
 - **[ai-park](https://kanta13jp1.github.io/ai-park/)** — Curated AI tool & engineering console built with Next.js on GitHub Pages.
 - **[omochi-tune](https://kanta13jp1.github.io/omochi-tune/)** — Interactive tarot event portal ([repo](https://github.com/kanta13jp1/omochi-tune)) with automated build & Playwright E2E gates.
-- **[copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai)** / **[open-now-japan](https://github.com/kanta13jp1/open-now-japan)** — Lightweight WordPress plugins for AI-ready Markdown export and real-time Japan business hours.
+- **[copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai)** / **[open-now-japan](https://github.com/kanta13jp1/open-now-japan)** *(GPL-2.0)* — Lightweight WordPress plugins for AI-ready Markdown export and real-time Japan business hours.
 - **[HexCiv Mini](https://kanta13jp1.github.io/HexCivMini/)** — Unity WebGL tactical hex-siege mini-game derived from [HexCiv](https://github.com/kanta13jp1/HexCiv).
 
 ## Engineering Focus
@@ -19,11 +19,13 @@ Indie developer & technical writer building practical personal-productivity soft
 - **Security & Web Performance**: Supabase Row Level Security (RLS), pre-commit secret scanning, Core Web Vitals (LCP/INP/CLS), Canonical/OGP hygiene, and WCAG 2.2 / `overflowPx: 0` visual verification.
 - **QA, Testing & Observability**: ISTQB/DORA 4 metrics, deterministic schema contract tests, Playwright visual regression gates, and OpenTelemetry/Sentry real-event SLO verification.
 - **Prompt Evals, Data & Release/API Ops**: Golden Dataset regression evals, zero-downtime PostgreSQL/Supabase migrations, live deploy commit-SHA verification, webhook idempotency/backoff contracts, and cross-channel reply-SLA funnel hygiene.
+- **Incident Recovery & AI FinOps**: 3-2-1-1-0 backup/restore drills, measured RTO/RPO runbooks, and FinOps token/model-routing & cloud usage cost optimization.
 
 ## Public Channels & Writing
 
 | Platform | Handle / Link | Focus |
 |---|---|---|
+| Portfolio Hub | [kanta13jp1.github.io](https://kanta13jp1.github.io/) | Unified project & channel directory |
 | X (Main) | [@kanta13jp1](https://x.com/kanta13jp1) | Indie dev logs, AI agent guardrails & OSS releases |
 | Zenn | [zenn.dev/kanta13jp1](https://zenn.dev/kanta13jp1) | Technical deep-dives & reproducible benchmarks |
 | dev.to | [dev.to/kanta13jp1](https://dev.to/kanta13jp1) | English engineering logs & workflow patterns |
