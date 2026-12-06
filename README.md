@@ -22,6 +22,7 @@ Indie developer & technical writer building practical personal-productivity soft
 - **Incident Recovery & AI FinOps**: 3-2-1-1-0 backup/restore drills, measured RTO/RPO runbooks, and FinOps token/model-routing & cloud usage cost optimization.
 - **DX, Discovery & Automation SRE**: Diátaxis quickstarts, JTBD qualitative discovery, zero-token Sidecar pre-gates & idempotent cron workflows, and format-native content repurposing.
 - **Growth Hygiene & Ethical Lifecycle**: Keep a Changelog 1.1 / SemVer 2.0 OSS `SUPPORT.md` & `CHANGELOG.md` baselines, `object_action` zero-PII event taxonomy, Open Graph sharing hygiene, and 16 CFR Part 425 / RFC 8058 non-dark-pattern retention.
+- **Inclusive UX & AI Safety Guardrails (75-Pillar Ops)**: Continuous W3C WCAG 2.2 AA / WAI-ARIA APG public HTML checks and OWASP LLM Top 10 / NIST AI RMF indirect-injection boundaries, least-privilege execution, and zero-secret pre-commit scans.
 
 ## Latest Verified Publications
 
