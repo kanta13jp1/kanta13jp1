@@ -21,11 +21,14 @@ Indie developer & technical writer building practical personal-productivity soft
 - **Prompt Evals, Data & Release/API Ops**: Golden Dataset regression evals, zero-downtime PostgreSQL/Supabase migrations, live deploy commit-SHA verification, webhook idempotency/backoff contracts, and cross-channel reply-SLA funnel hygiene.
 - **Incident Recovery & AI FinOps**: 3-2-1-1-0 backup/restore drills, measured RTO/RPO runbooks, and FinOps token/model-routing & cloud usage cost optimization.
 - **DX, Discovery & Automation SRE**: Diátaxis quickstarts, JTBD qualitative discovery, zero-token Sidecar pre-gates & idempotent cron workflows, and format-native content repurposing.
+- **Growth Hygiene & Ethical Lifecycle**: Keep a Changelog 1.1 / SemVer 2.0 OSS `SUPPORT.md` & `CHANGELOG.md` baselines, `object_action` zero-PII event taxonomy, Open Graph sharing hygiene, and 16 CFR Part 425 / RFC 8058 non-dark-pattern retention.
 
 ## Latest Verified Publications
 
 - [Flutter Cross-Platform Release Checklist (Web / iOS / Android)](https://zenn.dev/kanta13jp1/articles/cross-platform-release-checklist) — Separating shared code from per-platform verification logs (Zenn).
 - [Antigravity Orchestrator Model Benchmarks](https://zenn.dev/kanta13jp1/articles/antigravity-orchestrator-model-benchmarks) — Multi-trial benchmark & boundary comparison (Zenn).
+- [5 Design Rules for Sharing a Single Source-of-Truth Master Across Humans and Multiple AI Agents](https://dev.to/kanta13jp1/5-design-rules-for-sharing-a-single-source-of-truth-master-across-humans-and-multiple-ai-agents-4ko6) — Deterministic SSOT governance & byte-parity sync (dev.to).
+- [Turning Every User Question Into Self-Serve Documentation: A Practical KCS Support Loop for Solo Developers](https://dev.to/kanta13jp1/turning-every-user-question-into-self-serve-documentation-a-practical-kcs-support-loop-for-solo-24lp) — KCS + ITIL 4 zero-PII VoC loop (dev.to).
 
 ## Public Channels & Writing
 
