@@ -20,6 +20,12 @@ Indie developer & technical writer building practical personal-productivity soft
 - **QA, Testing & Observability**: ISTQB/DORA 4 metrics, deterministic schema contract tests, Playwright visual regression gates, and OpenTelemetry/Sentry real-event SLO verification.
 - **Prompt Evals, Data & Release/API Ops**: Golden Dataset regression evals, zero-downtime PostgreSQL/Supabase migrations, live deploy commit-SHA verification, webhook idempotency/backoff contracts, and cross-channel reply-SLA funnel hygiene.
 - **Incident Recovery & AI FinOps**: 3-2-1-1-0 backup/restore drills, measured RTO/RPO runbooks, and FinOps token/model-routing & cloud usage cost optimization.
+- **DX, Discovery & Automation SRE**: Diátaxis quickstarts, JTBD qualitative discovery, zero-token Sidecar pre-gates & idempotent cron workflows, and format-native content repurposing.
+
+## Latest Verified Publications
+
+- [Flutter Cross-Platform Release Checklist (Web / iOS / Android)](https://zenn.dev/kanta13jp1/articles/cross-platform-release-checklist) — Separating shared code from per-platform verification logs (Zenn).
+- [Antigravity Orchestrator Model Benchmarks](https://zenn.dev/kanta13jp1/articles/antigravity-orchestrator-model-benchmarks) — Multi-trial benchmark & boundary comparison (Zenn).
 
 ## Public Channels & Writing
 
