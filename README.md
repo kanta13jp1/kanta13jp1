@@ -22,9 +22,11 @@ Indie developer & technical writer building practical personal-productivity soft
 - **Incident Recovery & AI FinOps**: 3-2-1-1-0 backup/restore drills, measured RTO/RPO runbooks, and FinOps token/model-routing & cloud usage cost optimization.
 - **DX, Discovery & Automation SRE**: Diátaxis quickstarts, JTBD qualitative discovery, zero-token Sidecar pre-gates & idempotent cron workflows, and format-native content repurposing.
 - **Growth Hygiene & Ethical Lifecycle**: Keep a Changelog 1.1 / SemVer 2.0 OSS `SUPPORT.md` & `CHANGELOG.md` baselines, `object_action` zero-PII event taxonomy, Open Graph sharing hygiene, and 16 CFR Part 425 / RFC 8058 non-dark-pattern retention.
-- **Safety, Resilience, Delivery & Search Governance (81-Pillar Ops)**: W3C WCAG 2.2 AA / WAI-ARIA APG checks, OWASP LLM Top 10 / NIST AI RMF guardrails, Zero-PII & SLSA/SBOM supply-chain audits, non-destructive Chaos/k6 latency probes, Diátaxis/MADR Docs-as-Code freshness checks, OpenFeature/Argo Rollouts progressive delivery audits, and PostgreSQL FTS/`pg_trgm` Golden Query retrieval verification.
+- **Safety, Resilience, Delivery & AI Hub Governance (84-Pillar Ops)**: W3C WCAG 2.2 AA / WAI-ARIA APG checks, OWASP LLM Top 10 / NIST AI RMF guardrails, Zero-PII & SLSA/SBOM supply-chain audits, non-destructive Chaos/k6 latency probes, Diátaxis/MADR Docs-as-Code freshness checks, OpenFeature/Argo Rollouts progressive delivery audits, PostgreSQL FTS/`pg_trgm` retrieval checks, HTTP cache/budget enforcement, async idempotency/DLQ audits, and Hugging Face Hub/Model Cards/Spaces license & SHA-256 governance.
 
 ## Latest Verified Publications
+
+- [AIに再送信せず会話を発表する――Flutterの履歴にリプレイを追加した](https://zenn.dev/kanta13jp1/articles/flutter-saved-chat-replay) — Saved-chat replay in Flutter without redundant LLM calls (Zenn).
 
 - [Flutter Cross-Platform Release Checklist (Web / iOS / Android)](https://zenn.dev/kanta13jp1/articles/cross-platform-release-checklist) — Separating shared code from per-platform verification logs (Zenn).
 - [Antigravity Orchestrator Model Benchmarks](https://zenn.dev/kanta13jp1/articles/antigravity-orchestrator-model-benchmarks) — Multi-trial benchmark & boundary comparison (Zenn).
