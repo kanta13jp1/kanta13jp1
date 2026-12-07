@@ -1,47 +1,94 @@
 # Hi, I'm Kanta Umezawa (@kanta13jp1)
 
+
+
 Indie developer & technical writer building practical personal-productivity software, open-source AI agent guardrails, and zero-external-asset 3D/WebGL showcases.
+
+
 
 個人開発プロダクト「自分株式会社」・無料 OSS『agent-skills』・AI コーディングエージェント運用設計（Claude Code / Codex / Antigravity / MCP）の実測検証ログを公開しています。
 
+
+
 ## Featured Open-Source & Public Projects
 
+
+
 - **[agent-skills](https://github.com/kanta13jp1/agent-skills)** *(MIT)* — Zero-dependency deterministic CLI guardrails conforming to the Agent Skills spec (`windows-powershell-guard`, `oss-repo-snapshot`, `x-weighted-length`).
+
 - **[my_web_app (自分株式会社)](https://my-web-app-b67f4.web.app)** — Cross-platform Flutter & Supabase workspace for tasks, personal finance, notes, and AI trials.
+
 - **[ai-park](https://kanta13jp1.github.io/ai-park/)** — Curated AI tool & engineering console built with Next.js on GitHub Pages.
+
 - **[omochi-tune](https://kanta13jp1.github.io/omochi-tune/)** — Interactive tarot event portal ([repo](https://github.com/kanta13jp1/omochi-tune)) with automated build & Playwright E2E gates.
+
 - **[copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai)** / **[open-now-japan](https://github.com/kanta13jp1/open-now-japan)** *(GPL-2.0)* — Lightweight WordPress plugins for AI-ready Markdown export and real-time Japan business hours.
+
 - **[HexCiv Mini](https://kanta13jp1.github.io/HexCivMini/)** — Unity WebGL tactical hex-siege mini-game derived from [HexCiv](https://github.com/kanta13jp1/HexCiv).
+
+
 
 ## Engineering Focus
 
+
+
 - **Deterministic AI Guardrails**: Three-layer separation (always-on rules constitution, lazy-loaded `SKILL.md` workflows, read-only subagent reconnaissance), FIFO resource locks, and read-before-retry timeout recovery.
+
 - **Security & Web Performance**: Supabase Row Level Security (RLS), pre-commit secret scanning, Core Web Vitals (LCP/INP/CLS), Canonical/OGP hygiene, and WCAG 2.2 / `overflowPx: 0` visual verification.
+
 - **QA, Testing & Observability**: ISTQB/DORA 4 metrics, deterministic schema contract tests, Playwright visual regression gates, and OpenTelemetry/Sentry real-event SLO verification.
+
 - **Prompt Evals, Data & Release/API Ops**: Golden Dataset regression evals, zero-downtime PostgreSQL/Supabase migrations, live deploy commit-SHA verification, webhook idempotency/backoff contracts, and cross-channel reply-SLA funnel hygiene.
+
 - **Incident Recovery & AI FinOps**: 3-2-1-1-0 backup/restore drills, measured RTO/RPO runbooks, and FinOps token/model-routing & cloud usage cost optimization.
+
 - **DX, Discovery & Automation SRE**: Diátaxis quickstarts, JTBD qualitative discovery, zero-token Sidecar pre-gates & idempotent cron workflows, and format-native content repurposing.
+
 - **Growth Hygiene & Ethical Lifecycle**: Keep a Changelog 1.1 / SemVer 2.0 OSS `SUPPORT.md` & `CHANGELOG.md` baselines, `object_action` zero-PII event taxonomy, Open Graph sharing hygiene, and 16 CFR Part 425 / RFC 8058 non-dark-pattern retention.
-- **Safety, Resilience, Delivery & AI Hub Governance (84-Pillar Ops)**: W3C WCAG 2.2 AA / WAI-ARIA APG checks, OWASP LLM Top 10 / NIST AI RMF guardrails, Zero-PII & SLSA/SBOM supply-chain audits, non-destructive Chaos/k6 latency probes, Diátaxis/MADR Docs-as-Code freshness checks, OpenFeature/Argo Rollouts progressive delivery audits, PostgreSQL FTS/`pg_trgm` retrieval checks, HTTP cache/budget enforcement, async idempotency/DLQ audits, and Hugging Face Hub/Model Cards/Spaces license & SHA-256 governance.
+
+- **Safety, Resilience, Delivery, AI Hub & Creator Benchmark Governance (85-Pillar Ops)**: W3C WCAG 2.2 AA / WAI-ARIA APG checks, OWASP LLM Top 10 / NIST AI RMF guardrails, Zero-PII & SLSA/SBOM supply-chain audits, non-destructive Chaos/k6 latency probes, Diátaxis/MADR Docs-as-Code freshness checks, OpenFeature/Argo Rollouts progressive delivery audits, PostgreSQL FTS/`pg_trgm` retrieval checks, HTTP cache/budget enforcement, async idempotency/DLQ audits, Hugging Face Hub/Model Cards/Spaces license & SHA-256 governance, and original-verification X monetization ops.
+
+
 
 ## Latest Verified Publications
 
+
+
 - [AIに再送信せず会話を発表する――Flutterの履歴にリプレイを追加した](https://zenn.dev/kanta13jp1/articles/flutter-saved-chat-replay) — Saved-chat replay in Flutter without redundant LLM calls (Zenn).
 
+
+
 - [Flutter Cross-Platform Release Checklist (Web / iOS / Android)](https://zenn.dev/kanta13jp1/articles/cross-platform-release-checklist) — Separating shared code from per-platform verification logs (Zenn).
+
 - [Antigravity Orchestrator Model Benchmarks](https://zenn.dev/kanta13jp1/articles/antigravity-orchestrator-model-benchmarks) — Multi-trial benchmark & boundary comparison (Zenn).
+
 - [5 Design Rules for Sharing a Single Source-of-Truth Master Across Humans and Multiple AI Agents](https://dev.to/kanta13jp1/5-design-rules-for-sharing-a-single-source-of-truth-master-across-humans-and-multiple-ai-agents-4ko6) — Deterministic SSOT governance & byte-parity sync (dev.to).
+
 - [Turning Every User Question Into Self-Serve Documentation: A Practical KCS Support Loop for Solo Developers](https://dev.to/kanta13jp1/turning-every-user-question-into-self-serve-documentation-a-practical-kcs-support-loop-for-solo-24lp) — KCS + ITIL 4 zero-PII VoC loop (dev.to).
+
+
 
 ## Public Channels & Writing
 
+
+
 | Platform | Handle / Link | Focus |
+
 |---|---|---|
+
 | Portfolio Hub | [kanta13jp1.github.io](https://kanta13jp1.github.io/) | Unified project & channel directory |
+
 | X (Main) | [@kanta13jp1](https://x.com/kanta13jp1) | Indie dev logs, AI agent guardrails & OSS releases |
+
 | Zenn | [zenn.dev/kanta13jp1](https://zenn.dev/kanta13jp1) | Technical deep-dives & reproducible benchmarks |
+
 | dev.to | [dev.to/kanta13jp1](https://dev.to/kanta13jp1) | English engineering logs & workflow patterns |
+
 | Hashnode | [kanta13jp1.hashnode.dev](https://kanta13jp1.hashnode.dev) | Canonical-linked architecture guides |
+
 | note | [note.com/kanta0930](https://note.com/kanta0930) | Structured daily workflows & AI practice notes |
+
 | YouTube | [@kanta13jp12](https://www.youtube.com/@kanta13jp12) | 3D/WebGL & Blender showcases |
+
 | Bluesky | [@kanta13jp.bsky.social](https://bsky.app/profile/kanta13jp.bsky.social) | Short developer updates (`ja`) |
+
