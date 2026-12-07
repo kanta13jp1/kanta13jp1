@@ -22,7 +22,7 @@ Indie developer & technical writer building practical personal-productivity soft
 
 - **[omochi-tune](https://kanta13jp1.github.io/omochi-tune/)** — Interactive tarot event portal ([repo](https://github.com/kanta13jp1/omochi-tune)) with automated build & Playwright E2E gates.
 
-- **[copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai)** / **[open-now-japan](https://github.com/kanta13jp1/open-now-japan)** *(GPL-2.0)* — Lightweight WordPress plugins for AI-ready Markdown export and real-time Japan business hours.
+- **[copy-markdown-for-ai](https://github.com/kanta13jp1/copy-markdown-for-ai)** / **[open-now-japan](https://github.com/kanta13jp1/open-now-japan)** *(GPL-2.0)* — Lightweight WordPress plugins for AI-ready Markdown export and real-time Japan business hours (tracked under Pillar #22 OSS metrics alongside `agent-skills` & [antigravity-guide](https://kanta13jp1.github.io/antigravity-guide/)).
 
 - **[HexCiv Mini](https://kanta13jp1.github.io/HexCivMini/)** — Unity WebGL tactical hex-siege mini-game derived from [HexCiv](https://github.com/kanta13jp1/HexCiv).
 
@@ -46,7 +46,7 @@ Indie developer & technical writer building practical personal-productivity soft
 
 - **Growth Hygiene & Ethical Lifecycle**: Keep a Changelog 1.1 / SemVer 2.0 OSS `SUPPORT.md` & `CHANGELOG.md` baselines, `object_action` zero-PII event taxonomy, Open Graph sharing hygiene, and 16 CFR Part 425 / RFC 8058 non-dark-pattern retention.
 
-- **Safety, Resilience, Delivery, AI Hub & Creator Benchmark & Music Co-Production Governance (86-Pillar Ops)**: W3C WCAG 2.2 AA / WAI-ARIA APG checks, OWASP LLM Top 10 / NIST AI RMF guardrails, Zero-PII & SLSA/SBOM supply-chain audits, non-destructive Chaos/k6 latency probes, Diátaxis/MADR Docs-as-Code freshness checks, OpenFeature/Argo Rollouts progressive delivery audits, PostgreSQL FTS/`pg_trgm` retrieval checks, HTTP cache/budget enforcement, async idempotency/DLQ audits, Hugging Face Hub/Model Cards/Spaces license & SHA-256 governance, original-verification X monetization ops, deterministic Muse×Antigravity -14 LUFS music production, local-first Obsidian Vault PKM governance (YAML Properties, JSON Canvas 1.0, `.obsidian/workspace*.json` isolation), and cross-portfolio GitHub profile/notification/byte-parity ops across 47 public repos.
+- **Safety, Resilience, Delivery, AI Hub, PKM, GitHub & 3D Pipeline Governance (89-Pillar Ops)**: W3C WCAG 2.2 AA / WAI-ARIA APG checks, OWASP LLM Top 10 / NIST AI RMF guardrails, Zero-PII & SLSA/SBOM supply-chain audits, non-destructive Chaos/k6 latency probes, Diátaxis/MADR Docs-as-Code freshness checks, OpenFeature/Argo Rollouts progressive delivery audits, PostgreSQL FTS/`pg_trgm` retrieval checks, HTTP cache/budget enforcement, async idempotency/DLQ audits, Hugging Face Hub/Model Cards/Spaces license & SHA-256 governance, original-verification X monetization ops, deterministic Muse×Antigravity -14 LUFS music production, local-first Obsidian Vault PKM governance (YAML Properties, JSON Canvas 1.0, `.obsidian/workspace*.json` isolation), cross-portfolio GitHub profile/notification/byte-parity ops (23 public repos〔20 active + 3 archived forks〕, 35 private repos), and headless Blender 5.3 CLI / `bpy` / USD / glTF 3D production governance.
 
 
 
