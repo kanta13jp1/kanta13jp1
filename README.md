@@ -46,11 +46,13 @@ Indie developer & technical writer building practical personal-productivity soft
 
 - **Growth Hygiene & Ethical Lifecycle**: Keep a Changelog 1.1 / SemVer 2.0 OSS `SUPPORT.md` & `CHANGELOG.md` baselines, `object_action` zero-PII event taxonomy, Open Graph sharing hygiene, and 16 CFR Part 425 / RFC 8058 non-dark-pattern retention.
 
-- **Safety, Resilience, Delivery, AI Hub & Creator Benchmark & Music Co-Production Governance (86-Pillar Ops)**: W3C WCAG 2.2 AA / WAI-ARIA APG checks, OWASP LLM Top 10 / NIST AI RMF guardrails, Zero-PII & SLSA/SBOM supply-chain audits, non-destructive Chaos/k6 latency probes, Diátaxis/MADR Docs-as-Code freshness checks, OpenFeature/Argo Rollouts progressive delivery audits, PostgreSQL FTS/`pg_trgm` retrieval checks, HTTP cache/budget enforcement, async idempotency/DLQ audits, Hugging Face Hub/Model Cards/Spaces license & SHA-256 governance, original-verification X monetization ops, and deterministic Muse×Antigravity -14 LUFS music production.
+- **Safety, Resilience, Delivery, AI Hub & Creator Benchmark & Music Co-Production Governance (86-Pillar Ops)**: W3C WCAG 2.2 AA / WAI-ARIA APG checks, OWASP LLM Top 10 / NIST AI RMF guardrails, Zero-PII & SLSA/SBOM supply-chain audits, non-destructive Chaos/k6 latency probes, Diátaxis/MADR Docs-as-Code freshness checks, OpenFeature/Argo Rollouts progressive delivery audits, PostgreSQL FTS/`pg_trgm` retrieval checks, HTTP cache/budget enforcement, async idempotency/DLQ audits, Hugging Face Hub/Model Cards/Spaces license & SHA-256 governance, original-verification X monetization ops, deterministic Muse×Antigravity -14 LUFS music production, and local-first Obsidian Vault PKM governance (YAML Properties, WikiLink audits, JSON Canvas 1.0, `.obsidian/workspace*.json` isolation).
 
 
 
 ## Latest Verified Publications
+
+- [Auditing a Live Flutter/Supabase/Firebase App with a Multi-Agent Swarm: 3 Low-Risk Cost Fixes That Needed Zero Infrastructure Downtime](https://dev.to/kanta13jp1/auditing-a-live-fluttersupabasefirebase-app-with-a-multi-agent-swarm-3-low-risk-cost-fixes-that-4445) — Neon+Carbon swarm cost audit (`-19.78 MB` bundle trim, 1h cache fix, artifact retention) (dev.to).
 
 
 
