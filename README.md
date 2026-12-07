@@ -22,7 +22,7 @@ Indie developer & technical writer building practical personal-productivity soft
 - **Incident Recovery & AI FinOps**: 3-2-1-1-0 backup/restore drills, measured RTO/RPO runbooks, and FinOps token/model-routing & cloud usage cost optimization.
 - **DX, Discovery & Automation SRE**: Diátaxis quickstarts, JTBD qualitative discovery, zero-token Sidecar pre-gates & idempotent cron workflows, and format-native content repurposing.
 - **Growth Hygiene & Ethical Lifecycle**: Keep a Changelog 1.1 / SemVer 2.0 OSS `SUPPORT.md` & `CHANGELOG.md` baselines, `object_action` zero-PII event taxonomy, Open Graph sharing hygiene, and 16 CFR Part 425 / RFC 8058 non-dark-pattern retention.
-- **Inclusive UX, AI Safety, Resilience & Docs-as-Code Governance (79-Pillar Ops)**: Continuous W3C WCAG 2.2 AA / WAI-ARIA APG checks, OWASP LLM Top 10 / NIST AI RMF guardrails, NIST Privacy / APPI / GDPR zero-PII boundaries, SLSA / OpenSSF Scorecard / CycloneDX supply-chain audits, non-destructive Chaos/k6 latency probes, and Diátaxis / MADR / automated freshness & link-integrity audits.
+- **Safety, Resilience, Delivery & Search Governance (81-Pillar Ops)**: W3C WCAG 2.2 AA / WAI-ARIA APG checks, OWASP LLM Top 10 / NIST AI RMF guardrails, Zero-PII & SLSA/SBOM supply-chain audits, non-destructive Chaos/k6 latency probes, Diátaxis/MADR Docs-as-Code freshness checks, OpenFeature/Argo Rollouts progressive delivery audits, and PostgreSQL FTS/`pg_trgm` Golden Query retrieval verification.
 
 ## Latest Verified Publications
 
