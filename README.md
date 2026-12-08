@@ -52,6 +52,14 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [Null vs. Zero: Guardrails for Reliable Multi-Channel Analytics Pipelines](https://dev.to/kanta13jp1/null-vs-zero-guardrails-for-reliable-multi-channel-analytics-pipelines-1meo) — Preserving unverified `null` metrics vs `0` defaults (`dev.to`).
+
+- [Single-Code Procedural 3D Video Pipelines: Automated -14 LUFS Audio and Contact-Sheet Gates](https://dev.to/kanta13jp1/single-code-procedural-3d-video-pipelines-automated-14-lufs-audio-and-contact-sheet-gates-4ggm) — Zero-external-asset 3D video QC (`dev.to`).
+
+- [学習用の資料を探す：Gemini Notebookの教科書一覧と引用確認の境界](https://zenn.dev/kanta13jp1/articles/gemini-notebook-textbook-citation) — Live `/knowledge-graph` boundary & textbook citation guide (Zenn).
+
+- [2026-12-09 日次運用ダイジェスト #08：第85柱過去最高更新・100柱連続防衛・YouTube/note/Zenn/TikTok検証報告](https://my-web-app-b67f4.web.app/blog/post?id=12551499-d502-47b0-8689-d90a0b37e282) — Priority #1 Pillar #85 record-breaking daily digest (`my_web_app`).
+
 - [Running an Obsidian Vault as a Local-First Knowledge Graph for Multi-Agent Workflows (YAML Properties, Link Audits, and UI State Hygiene)](https://dev.to/kanta13jp1/running-an-obsidian-vault-as-a-local-first-knowledge-graph-for-multi-agent-workflows-yaml-47k) — Local-first Markdown graph hygiene (`dev.to`).
 
 - [Auditing a Live Flutter/Supabase/Firebase App with a Multi-Agent Swarm: 3 Low-Risk Cost Fixes That Needed Zero Infrastructure Downtime](https://dev.to/kanta13jp1/auditing-a-live-fluttersupabasefirebase-app-with-a-multi-agent-swarm-3-low-risk-cost-fixes-that-4445) — Neon+Carbon swarm cost audit (`-19.78 MB` bundle trim, 1h cache fix, artifact retention) (dev.to).
