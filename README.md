@@ -52,6 +52,10 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [強い言い切りポジション型と短文リアル反応型の使い分け——X検証ベンチマーク追加分析](https://my-web-app-b67f4.web.app/blog/post?id=02f0e0fd-75f4-4274-9197-576083a02e82) — Clean technical/verification guide (`my_web_app` Blog).
+
+- [収益化基盤の「未確定売上を0にしない」10ゲート常設監視と集計遅延解消の実務設計](https://my-web-app-b67f4.web.app/blog/post?id=325c973e-6533-4645-a9e9-69a3874bd330) — Clean monetization monitoring guide (`my_web_app` Blog).
+
 - [そのまま使える「null厳守・10ゲート監視・遅延切り分け」実務設計キット](https://note.com/kanta0930/n/ne241e580bee4) — note Paid/Membership template kit.
 
 - [100テーマを毎日破綻させずに回す「除外タグ分離」と個人検証の発信ルール](https://note.com/kanta0930/n/n15b09d02fe08) — note Free guide (`mba9e732952d9`).
