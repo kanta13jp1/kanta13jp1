@@ -52,6 +52,10 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [収益舞台裏の泥臭い開示とローカル応用連想に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=e90775c4-d93e-409f-9e56-3c790bbb5c99) — Priority #1 Pillar #85 transparency & offline-application hooks (`my_web_app`).
+
+- [自分株式会社 Windows アプリ v1.0.13.1 を Cloud-First 不変タグで週次公開しました](https://my-web-app-b67f4.web.app/blog/post?id=551ce6f4-9f79-4966-8443-b7a4fe1d4800) — Pillar #17 Cloud-First Windows build Run 48323541320 (MSIX/ZIP/CER, immutable tag preserving WinGet PR #494847) (`my_web_app`).
+
 - [一次ソースコード差分の抜粋提示と読者層への親近感共有に見るX発信設計](https://my-web-app-b67f4.web.app/blog/post?id=23d09973-eec1-4ef3-a77d-02cd12c5f531) — Priority #1 Pillar #85 config-diff primary evidence & community appreciation cadence (`my_web_app`).
 
 - [ブラウザで遊べるUnity WebGL戦略ミニゲーム HexCiv Mini v0.2 公開と戦闘予測の実装記録](https://my-web-app-b67f4.web.app/blog/post?id=27169f77-d909-49e0-be18-c0045ecf7ea5) — Pillar #14 Stage 4 Iron Pass, pure PreviewCombat forecast, 15/15 tests & GitHub Release `v0.2` (`my_web_app`).
