@@ -52,6 +52,8 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [床置きゼロと不明袋の当日処分を止めない3R・生活衛生10ゲート監査設計](https://my-web-app-b67f4.web.app/blog/post?id=5c71bef0-8e2a-439d-8e80-21e6ef5f2953) — 10-gate automated 3R/Floor-Zero/hygiene audit with strict privacy & null reporting guardrails (`my_web_app` Blog).
+- [Gemini API「Nano Banana 3」一次仕様とSynthID・透過PNG運用の実務境界](https://my-web-app-b67f4.web.app/blog/post?id=196022f0-b11a-4cce-a2b6-f5cfddafc2dd) — Primary official specs for all 6 Nano Banana models, RGBA PNG, layer decomposition, and SynthID (`my_web_app` Blog).
 - [「限界+α」を仕組みで回す：Vault・3D制作・3大クラウド横断の安全実測ガイド](https://my-web-app-b67f4.web.app/blog/post?id=3c683b70-7808-47d7-9541-1bedc2847a82) — Cross-stack zero-key verification & safe creative +alpha design (`my_web_app` Blog).
 
 - [読書・公式アカデミー学習を止めない10ゲート監視と未確認null分離設計](https://my-web-app-b67f4.web.app/blog/post?id=62726e84-92b5-41f6-aa92-ffa947220902) — Official academy & reading 10-gate monitor (`my_web_app` Blog).
