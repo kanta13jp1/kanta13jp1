@@ -52,6 +52,10 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [リプライ単独リンク保存率1.85倍と「実行条件＋日付差分」に見るX検証発信の設計](https://my-web-app-b67f4.web.app/blog/post?id=491fc459-f760-41fb-9e63-909e3f42c5b9) — Priority #1 Pillar #85 X reply-card & execution-condition pattern (`my_web_app`).
+
+- [禁煙継続の記録を未報告のまま推測せず毎日監視する10ゲート運用設計](https://my-web-app-b67f4.web.app/blog/post?id=64171894-3312-4498-a898-00f3ddfb32c0) — Pillar #28 non-fabricated 10-gate operational monitor (`my_web_app`).
+
 - [固定ツイート62万表示の構造と3行比較フックに見るX技術発信の緩急設計](https://my-web-app-b67f4.web.app/blog/post?id=a5294f2e-6b09-44f5-a00c-27056ba13eb7) — Priority #1 Pillar #85 X pinned-anchor & short-hook cadence split (`my_web_app`).
 
 - [家事・日常タスクを「個人報告は推測せず」毎日監視できる10ゲート運用設計](https://my-web-app-b67f4.web.app/blog/post?id=22630998-d83f-42aa-ab50-609b2697a2cf) — Pillar #19 privacy-safe 10-gate operational monitor (`my_web_app`).
