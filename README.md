@@ -52,6 +52,8 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [技術ツールの強い言い切り推奨と「軽量性」の実測短評に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=d96708e2-6c3c-4637-9ec4-95cab360298f) — Priority #1 Pillar #85 focused workflow endorsement & lightweight-runtime proof (`my_web_app`).
+
 - [収益舞台裏の泥臭い開示とローカル応用連想に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=e90775c4-d93e-409f-9e56-3c790bbb5c99) — Priority #1 Pillar #85 transparency & offline-application hooks (`my_web_app`).
 
 - [自分株式会社 Windows アプリ v1.0.13.1 を Cloud-First 不変タグで週次公開しました](https://my-web-app-b67f4.web.app/blog/post?id=551ce6f4-9f79-4966-8443-b7a4fe1d4800) — Pillar #17 Cloud-First Windows build Run 48323541320 (MSIX/ZIP/CER, immutable tag preserving WinGet PR #494847) (`my_web_app`).
