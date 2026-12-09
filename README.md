@@ -52,6 +52,8 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [軽量な実運用環境の報告と開発記事の引用2行フックによるX検証設計](https://my-web-app-b67f4.web.app/blog/post?id=9c09d8a4-771c-4d76-bbcd-b9daf017a2ac) — Priority #1 Pillar #85 lightweight-VM proof (1.26x BM ratio) & tech-quote 2-line question hook (`my_web_app`).
+
 - [自己引用で過去の速報を再接続する型と引用対比フックによるX検証設計](https://my-web-app-b67f4.web.app/blog/post?id=4e9a03c5-a459-40b8-8aeb-a753d59c5139) — Priority #1 Pillar #85 self-quote reactivation & implementation comparison hook (`my_web_app`).
 
 - [睡眠と運動の自己記録を医療情報と分けて毎日見守る10ゲート設計](https://my-web-app-b67f4.web.app/blog/post?id=e0253779-ebb2-47ac-a615-dca085a9f875) — Pillar #67 zero-medical-PII 10-gate sleep & activity monitor (`my_web_app`).
