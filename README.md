@@ -52,6 +52,10 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [固定ツイート62万表示の構造と3行比較フックに見るX技術発信の緩急設計](https://my-web-app-b67f4.web.app/blog/post?id=a5294f2e-6b09-44f5-a00c-27056ba13eb7) — Priority #1 Pillar #85 X pinned-anchor & short-hook cadence split (`my_web_app`).
+
+- [家事・日常タスクを「個人報告は推測せず」毎日監視できる10ゲート運用設計](https://my-web-app-b67f4.web.app/blog/post?id=22630998-d83f-42aa-ab50-609b2697a2cf) — Pillar #19 privacy-safe 10-gate operational monitor (`my_web_app`).
+
 - [保存率1.5倍の「実機検証OSS解説」と速報反応型に見るX技術発信の役割分離](https://my-web-app-b67f4.web.app/blog/post?id=e3bdc4c4-8609-4e7b-8c34-7192cb407e66) — Priority #1 Pillar #85 X bookmark/reach format split (`my_web_app`).
 
 - [WordPress・Wix 開発柱の集計遅延を解消した10ゲートリアルタイム監視の設計](https://my-web-app-b67f4.web.app/blog/post?id=bbb9a6f5-bed7-4270-b671-685bfa989aa2) — Pillar #18 WP/Wix real-time 10-gate monitor (`my_web_app`).
