@@ -52,6 +52,10 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [自己引用で過去の速報を再接続する型と引用対比フックによるX検証設計](https://my-web-app-b67f4.web.app/blog/post?id=4e9a03c5-a459-40b8-8aeb-a753d59c5139) — Priority #1 Pillar #85 self-quote reactivation & implementation comparison hook (`my_web_app`).
+
+- [睡眠と運動の自己記録を医療情報と分けて毎日見守る10ゲート設計](https://my-web-app-b67f4.web.app/blog/post?id=e0253779-ebb2-47ac-a615-dca085a9f875) — Pillar #67 zero-medical-PII 10-gate sleep & activity monitor (`my_web_app`).
+
 - [リプライ単独リンク保存率1.85倍と「実行条件＋日付差分」に見るX検証発信の設計](https://my-web-app-b67f4.web.app/blog/post?id=491fc459-f760-41fb-9e63-909e3f42c5b9) — Priority #1 Pillar #85 X reply-card & execution-condition pattern (`my_web_app`).
 
 - [禁煙継続の記録を未報告のまま推測せず毎日監視する10ゲート運用設計](https://my-web-app-b67f4.web.app/blog/post?id=64171894-3312-4498-a898-00f3ddfb32c0) — Pillar #28 non-fabricated 10-gate operational monitor (`my_web_app`).
