@@ -52,6 +52,10 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [課題直結OSSの無料公開宣言とAI委任の実証ビジュアルに見るX発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=e64becff-bc72-47ae-b040-9ef5a6000525) — Priority #1 Pillar #85 problem-driven MIT OSS launch & visual delegation hooks (`my_web_app`).
+
+- [TikTok Studio の集計遅延を動画別スナップショット差分で解消した監視設計](https://my-web-app-b67f4.web.app/blog/post?id=bdf3f9c4-539f-4916-82b4-4efc269a202e) — Pillar #9 deterministic per-video delta engine eliminating daily aggregation lag (`my_web_app`).
+
 - [技術ツールの強い言い切り推奨と「軽量性」の実測短評に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=d96708e2-6c3c-4637-9ec4-95cab360298f) — Priority #1 Pillar #85 focused workflow endorsement & lightweight-runtime proof (`my_web_app`).
 
 - [収益舞台裏の泥臭い開示とローカル応用連想に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=e90775c4-d93e-409f-9e56-3c790bbb5c99) — Priority #1 Pillar #85 transparency & offline-application hooks (`my_web_app`).
