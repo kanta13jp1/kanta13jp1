@@ -52,6 +52,10 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [一次ソースコード差分の抜粋提示と読者層への親近感共有に見るX発信設計](https://my-web-app-b67f4.web.app/blog/post?id=23d09973-eec1-4ef3-a77d-02cd12c5f531) — Priority #1 Pillar #85 config-diff primary evidence & community appreciation cadence (`my_web_app`).
+
+- [ブラウザで遊べるUnity WebGL戦略ミニゲーム HexCiv Mini v0.2 公開と戦闘予測の実装記録](https://my-web-app-b67f4.web.app/blog/post?id=27169f77-d909-49e0-be18-c0045ecf7ea5) — Pillar #14 Stage 4 Iron Pass, pure PreviewCombat forecast, 15/15 tests & GitHub Release `v0.2` (`my_web_app`).
+
 - [軽量な実運用環境の報告と開発記事の引用2行フックによるX検証設計](https://my-web-app-b67f4.web.app/blog/post?id=9c09d8a4-771c-4d76-bbcd-b9daf017a2ac) — Priority #1 Pillar #85 lightweight-VM proof (1.26x BM ratio) & tech-quote 2-line question hook (`my_web_app`).
 
 - [自己引用で過去の速報を再接続する型と引用対比フックによるX検証設計](https://my-web-app-b67f4.web.app/blog/post?id=4e9a03c5-a459-40b8-8aeb-a753d59c5139) — Priority #1 Pillar #85 self-quote reactivation & implementation comparison hook (`my_web_app`).
