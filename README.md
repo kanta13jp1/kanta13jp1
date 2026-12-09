@@ -52,6 +52,10 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [X技術発信で実験過程と読者体験を守る「参照再現の手応えメモ」と「表示ノイズ除去の高速改善」](https://my-web-app-b67f4.web.app/blog/post?id=c9e0097c-29f5-46c0-8930-17ac7d058df7) — Priority #1 Pillar #85 X structure observation & UX hygiene (`my_web_app`).
+
+- [Androidアプリ公開前でも毎日進捗を監視する10ゲート準備度モニター（Google Play 提出前の設計）](https://my-web-app-b67f4.web.app/blog/post?id=72300ab9-216f-4944-9cda-54f4ef9f6037) — Pillar #16 Android pre-launch 10-gate readiness monitor (`my_web_app`).
+
 - [X技術発信で保存と引用を伸ばす「強い前提フック＋一次引用」と「公式コミット日付つき根拠スレッド」](https://my-web-app-b67f4.web.app/blog/post?id=8fe97e32-9ba7-4cc3-8ff0-d47968804daa) — Priority #1 Pillar #85 X structure deep dive (`my_web_app`).
 
 - [iOSアプリ公開前でも毎日進捗を監視する10ゲート準備度モニター（準備度70%の実測記録）](https://my-web-app-b67f4.web.app/blog/post?id=3ab0d992-cd8a-4804-9b3d-a3389327989b) — Pillar #15 iOS pre-launch 10-gate readiness monitor (`my_web_app`).
