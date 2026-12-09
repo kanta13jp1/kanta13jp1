@@ -52,6 +52,14 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [X収益化と保存率を同時に引き上げる「結論先出し＋用語定義」と「現場問いかけ」の実践設計](https://my-web-app-b67f4.web.app/blog/post?id=860a01fe-9c21-4050-9d89-8cd6324ca193) — Priority #1 Pillar #85 X monetization synthesis (`my_web_app`).
+
+- [無料体験と有料価値の境界を明確にし、月次支出削減・返済管理と同じ規律で個人開発の収益化を設計する](https://my-web-app-b67f4.web.app/blog/post?id=b0e26e9b-f7e4-495e-9a74-a9b2a550dea1) — Transparent monetization & cost discipline (`my_web_app`).
+
+- [一次仕様を直接読んで実務に落とす：WCAG 2.2・OpenFeature・SLSA v1.0・Dart Format 4基準の共通原則](https://my-web-app-b67f4.web.app/blog/post?id=6c589ffe-95c7-4fe0-9d8e-7423bb27acf3) — Direct-spec learning output (`my_web_app`).
+
+- [複数リポジトリを横断開発するときに必須となる隔離・タイムアウト即停止・未確認null保護](https://my-web-app-b67f4.web.app/blog/post?id=c0b0d1f2-2ca1-4658-b5b4-500904898cbe) — Zenn Book ch08 cross-repo & timeout guardrails (`my_web_app`).
+
 - [Null vs. Zero: Guardrails for Reliable Multi-Channel Analytics Pipelines](https://dev.to/kanta13jp1/null-vs-zero-guardrails-for-reliable-multi-channel-analytics-pipelines-1meo) — Preserving unverified `null` metrics vs `0` defaults (`dev.to`).
 
 - [Single-Code Procedural 3D Video Pipelines: Automated -14 LUFS Audio and Contact-Sheet Gates](https://dev.to/kanta13jp1/single-code-procedural-3d-video-pipelines-automated-14-lufs-audio-and-contact-sheet-gates-4ggm) — Zero-external-asset 3D video QC (`dev.to`).
