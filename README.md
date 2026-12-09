@@ -52,6 +52,16 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [Eliminating Telemetry Lag on Meta-Monitors Without Fabricating Zeroes](https://dev.to/kanta13jp1/eliminating-telemetry-lag-on-meta-monitors-without-fabricating-zeroes-2kde) — Pillar #20 / #48 persistent 10-gate telemetry design (`dev.to`).
+
+- [Handling Paid API Cutoffs and 4-Hour UTC Analytics Delays With Honest Null Semantics](https://dev.to/kanta13jp1/handling-paid-api-cutoffs-and-4-hour-utc-analytics-delays-with-honest-null-semantics-1h7c) — Pillar #46 / #54 honest null contract (`dev.to`).
+
+- [10-Gate Meta-Monitor Telemetry: Keeping Uninstrumented Events Null While Eliminating Data Lag](https://kanta13jp1.hashnode.dev/10-gate-meta-monitor-telemetry-keeping-uninstrumented-events-null-while-eliminating-data-lag) — Pillar #11 / #51 cross-posted engineering note (`Hashnode`).
+
+- [第20柱「全100柱監視モニタ」に常設10ゲート評価を導入し、未計装クリックはnullのまま集計遅延を解消する](https://my-web-app-b67f4.web.app/blog/post?id=c66964ca-6bc9-45e6-9be8-adfdaf645249) — Pillar #20 permanent telemetry fix (`my_web_app`).
+
+- [構造ボトルネックのエンジニア的比喩解説と短文共感リアクションの使い分け](https://my-web-app-b67f4.web.app/blog/post?id=4b711d56-50c3-4de1-a1d7-c904a211b15c) — Priority #1 Pillar #85 30/4/14 milestone (`my_web_app`).
+
 - [ニッチ読者絞り込み＋検証環境共有と隠れクレジット喚起に見るX技術発信の2つの型](https://my-web-app-b67f4.web.app/blog/post?id=9a1e94ef-39c5-4aca-86f4-11e3ec0ef4b4) — Priority #1 Pillar #85 niche-audience filtering & subscriber credit alert hooks (`my_web_app`).
 
 - [全100柱 運用日報 #09（2026-12-10）：12/9 94/98達成と第9柱・第11柱の遅延解消](https://my-web-app-b67f4.web.app/blog/post?id=72ad8139-d844-4607-8e8d-2862c1bf8ec6) — Pillar #20 Daily Digest #09 (`pillar-ops-monitor`, 9-day streak).
