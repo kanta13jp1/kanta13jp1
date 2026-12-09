@@ -52,6 +52,12 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [そのまま使える「null厳守・10ゲート監視・遅延切り分け」実務設計キット](https://note.com/kanta0930/n/ne241e580bee4) — note Paid/Membership template kit.
+
+- [100テーマを毎日破綻させずに回す「除外タグ分離」と個人検証の発信ルール](https://note.com/kanta0930/n/n15b09d02fe08) — note Free guide (`mba9e732952d9`).
+
+- [未確認データを「0」にしない設計原則——集計遅延と計測漏れを防ぐ日次監視の基本](https://note.com/kanta0930/n/na34e942f08df) — note Free guide (`mba9e732952d9`).
+
 - [Eliminating Telemetry Lag on Meta-Monitors Without Fabricating Zeroes](https://dev.to/kanta13jp1/eliminating-telemetry-lag-on-meta-monitors-without-fabricating-zeroes-2kde) — Pillar #20 / #48 persistent 10-gate telemetry design (`dev.to`).
 
 - [Handling Paid API Cutoffs and 4-Hour UTC Analytics Delays With Honest Null Semantics](https://dev.to/kanta13jp1/handling-paid-api-cutoffs-and-4-hour-utc-analytics-delays-with-honest-null-semantics-1h7c) — Pillar #46 / #54 honest null contract (`dev.to`).
