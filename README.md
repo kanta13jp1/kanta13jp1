@@ -52,6 +52,7 @@ Indie developer & technical writer building practical personal-productivity soft
 
 ## Latest Verified Publications
 
+- [Gemini API「Nano Banana 3」一次仕様まとめ——透過PNG・レイヤー分解・SynthIDの実務境界](https://note.com/kanta0930/n/naa53e2d7fa66) — Free note guide on Nano Banana 3 specs, SynthID provenance, and visual QA.
 - [反応の核を再提示する振り返り引用型と技術デモの入り口設計（第85柱分析）](https://my-web-app-b67f4.web.app/blog/post?id=fe41aa5b-6d74-48f9-b1e9-f9cad8bba96a) — Quote-loop synthesis & accessible technical demo framing (`my_web_app` Blog).
 - [未確認データを「0」にしない——100指標を破綻させず回す集計遅延ゼロ監視と誠実検証の実践設計](https://x.com/kanta13jp1/article/2130779201724932467) — X Article #12 on zero-lag telemetry & strict null preservation.
 - [床置きゼロと不明袋の当日処分を止めない3R・生活衛生10ゲート監査設計](https://my-web-app-b67f4.web.app/blog/post?id=5c71bef0-8e2a-439d-8e80-21e6ef5f2953) — 10-gate automated 3R/Floor-Zero/hygiene audit with strict privacy & null reporting guardrails (`my_web_app` Blog).
